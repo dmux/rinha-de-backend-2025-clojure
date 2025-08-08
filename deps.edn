@@ -1,0 +1,22 @@
+{:deps
+ {org.clojure/clojure {:mvn/version "1.11.2"}
+  cheshire/cheshire {:mvn/version "5.11.0"}
+  ring/ring-core {:mvn/version "1.12.1"}
+  ring/ring-jetty-adapter {:mvn/version "1.12.1"}
+  compojure/compojure {:mvn/version "1.7.1"}
+  clj-http/clj-http {:mvn/version "3.12.3"}
+  org.clojure/core.async {:mvn/version "1.6.681"}
+  org.eclipse.jetty/jetty-server {:mvn/version "11.0.18"}}
+ 
+ :aliases
+ {:fast {:jvm-opts ["-server"
+                    "-XX:+UseSerialGC"
+                    "-XX:+DisableExplicitGC"
+                    "-Xms8m"
+                    "-Xmx48m"
+                    "-XX:MaxMetaspaceSize=24m"
+                    "-XX:CompressedClassSpaceSize=8m"
+                    "-Dclojure.compiler.direct-linking=true"
+                    "-XX:+TieredCompilation"
+                    "-XX:TieredStopAtLevel=1"
+                    "-Dcom.sun.management.jmxremote=false"]}}}
